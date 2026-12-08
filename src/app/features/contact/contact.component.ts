@@ -1,15 +1,15 @@
-import { NgOptimizedImage } from '@angular/common';
 import { ChangeDetectionStrategy, Component } from '@angular/core';
 import { LucideArrowUpRight, LucideDownload, LucideMail, LucideMessageCircle, LucidePhone } from '@lucide/angular';
 import { CONTACT_PATHS, LINKS } from '../../data/portfolio.data';
 
 @Component({
   selector: 'app-contact',
-  imports: [NgOptimizedImage, LucideArrowUpRight, LucideDownload, LucideMail, LucideMessageCircle, LucidePhone],
+  imports: [LucideArrowUpRight, LucideDownload, LucideMail, LucideMessageCircle, LucidePhone],
   template: `
-    <section id="contact" class="contact section-shell section-pad" aria-labelledby="contact-title">
-      <div class="contact-portrait reveal image-mask"><img ngSrc="assets/portfolio/arun/contact/arun-contact-portrait.webp" width="1120" height="1400" loading="lazy" alt="A friendly closing portrait of Arun Kumar in a dark studio"></div>
-      <div class="contact-copy reveal"><p class="eyebrow">10 / CONTACT</p><h2 id="contact-title">Let’s connect the next idea.</h2><p>Choose the conversation that fits. Arun will take it from there.</p>
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="shell">
+      <svg class="merge" viewBox="0 0 600 120" aria-hidden="true"><path pathLength="1" d="M14 0V104"/><circle class="pulse" cx="14" cy="104" r="12"/><circle cx="14" cy="104" r="12"/></svg>
+      <div class="contact-copy"><h2 id="contact-title">Let’s connect the next idea.</h2><p>Choose the conversation that fits. Arun will take it from there.</p>
         <div class="contact-paths">
           @for (path of paths; track path.audience) { <a [href]="links.email + '?subject=' + encode(path.subject)"><small>{{ path.audience }}</small><strong>{{ path.label }}</strong><svg lucideArrowUpRight aria-hidden="true"></svg></a> }
         </div>
@@ -23,8 +23,9 @@ import { CONTACT_PATHS, LINKS } from '../../data/portfolio.data';
         </div>
         <p class="contact-meta"><a [href]="links.phone"><svg lucidePhone aria-hidden="true"></svg>+91 97902 88107</a><span>· Tamil Nadu, India</span></p>
       </div>
+      </div>
     </section>
-    <a class="mobile-contact" [href]="links.whatsapp" target="_blank" rel="noopener noreferrer"><svg lucideMessageCircle aria-hidden="true"></svg>Start a conversation</a>
+    <a class="mobile-contact" aria-label="Start a conversation on WhatsApp" [href]="links.whatsapp" target="_blank" rel="noopener noreferrer"><svg lucideMessageCircle aria-hidden="true"></svg></a>
   `,
   changeDetection: ChangeDetectionStrategy.OnPush
 })

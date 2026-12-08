@@ -11,10 +11,9 @@ export const LINKS = {
 } as const;
 
 export const NAV_ITEMS: readonly NavItem[] = [
-  { label: 'Home', target: 'home' }, { label: 'Skills', target: 'skills' },
-  { label: 'Experience', target: 'experience' }, { label: 'Work', target: 'work' },
-  { label: 'Services', target: 'services' }, { label: 'Story', target: 'story' },
-  { label: 'Contact', target: 'contact' }
+  { label: 'Experience', target: 'experience' }, { label: 'Skills', target: 'skills' },
+  { label: 'Work', target: 'work' }, { label: 'Services', target: 'services' },
+  { label: 'Story', target: 'story' }, { label: 'Contact', target: 'contact' }
 ];
 
 // Update audience figures here without touching templates.
@@ -22,12 +21,6 @@ export const PROOF_STATS: readonly ProofStat[] = [
   { value: '4.5+', label: 'Years Engineering' }, { value: '3', label: 'Professional Awards' },
   { value: '7.3K+', label: 'LinkedIn Followers' }, { value: '500+', label: 'Connections' }
 ];
-
-export const HERO_TECH = [
-  ['Angular', 'angular.svg'], ['TypeScript', 'typescript.svg'], ['JavaScript', 'javascript.svg'],
-  ['HTML5', 'html5.svg'], ['CSS3', 'css.svg'], ['NgRx', 'ngrx.svg'],
-  ['RxJS', 'reactivex.svg'], ['REST API', 'rest-api.svg'], ['.NET', 'dotnet.svg'], ['Neo4j', 'neo4j.svg']
-] as const;
 
 const groupDescriptions: Record<string, string> = {
   'Front-end': 'Polished, accessible Angular interfaces built for real product teams.',
@@ -39,18 +32,18 @@ const groupDescriptions: Record<string, string> = {
 };
 
 export const SKILL_NODES: readonly SkillNode[] = [
-  { id: 'angular', label: 'Angular', group: 'Front-end', description: groupDescriptions['Front-end'], x: 18, y: 25, logo: 'angular.svg' },
-  { id: 'typescript', label: 'TypeScript', group: 'Front-end', description: groupDescriptions['Front-end'], x: 13, y: 52, logo: 'typescript.svg' },
-  { id: 'frontend', label: 'UI systems', group: 'Front-end', description: 'JavaScript · HTML5 · CSS3 · Material · PrimeNG', x: 26, y: 74 },
-  { id: 'ngrx', label: 'NgRx', group: 'Reactive architecture', description: groupDescriptions['Reactive architecture'], x: 41, y: 18, logo: 'ngrx.svg' },
-  { id: 'rxjs', label: 'RxJS', group: 'Reactive architecture', description: groupDescriptions['Reactive architecture'], x: 55, y: 16, logo: 'reactivex.svg' },
-  { id: 'signals', label: 'Signals', group: 'Reactive architecture', description: 'Signals · component state · API streams', x: 48, y: 37 },
-  { id: 'rest', label: 'REST API', group: 'Services', description: groupDescriptions['Services'], x: 73, y: 22, logo: 'rest-api.svg' },
-  { id: 'dotnet', label: '.NET APIs', group: 'Services', description: 'REST · gRPC-Web · SignalR · existing .NET services', x: 86, y: 39, logo: 'dotnet.svg' },
-  { id: 'neo4j', label: 'Neo4j', group: 'Data', description: groupDescriptions['Data'], x: 78, y: 69, logo: 'neo4j.svg' },
-  { id: 'data', label: 'Data stores', group: 'Data', description: 'MSSQL · PostgreSQL · Amazon S3', x: 65, y: 82 },
-  { id: 'viz', label: 'Visualisation', group: 'Visualisation', description: 'D3.js · Chart.js · amCharts', x: 39, y: 83 },
-  { id: 'delivery', label: 'Delivery', group: 'Delivery', description: 'Azure DevOps · Git · CI/CD · Docker · Kubernetes · Kibana', x: 18, y: 84 }
+  { id: 'angular', label: 'Angular', group: 'Front-end', description: groupDescriptions['Front-end'], logo: 'angular.svg' },
+  { id: 'typescript', label: 'TypeScript', group: 'Front-end', description: groupDescriptions['Front-end'], logo: 'typescript.svg' },
+  { id: 'frontend', label: 'UI systems', group: 'Front-end', description: 'JavaScript · HTML5 · CSS3 · Material · PrimeNG' },
+  { id: 'ngrx', label: 'NgRx', group: 'Reactive architecture', description: groupDescriptions['Reactive architecture'], logo: 'ngrx.svg' },
+  { id: 'rxjs', label: 'RxJS', group: 'Reactive architecture', description: groupDescriptions['Reactive architecture'], logo: 'reactivex.svg' },
+  { id: 'signals', label: 'Signals', group: 'Reactive architecture', description: 'Signals · component state · API streams' },
+  { id: 'rest', label: 'REST API', group: 'Services', description: groupDescriptions['Services'], logo: 'rest-api.svg' },
+  { id: 'dotnet', label: '.NET APIs', group: 'Services', description: 'REST · gRPC-Web · SignalR · existing .NET services', logo: 'dotnet.svg' },
+  { id: 'neo4j', label: 'Neo4j', group: 'Data', description: groupDescriptions['Data'], logo: 'neo4j.svg' },
+  { id: 'data', label: 'Data stores', group: 'Data', description: 'MSSQL · PostgreSQL · Amazon S3' },
+  { id: 'viz', label: 'Visualisation', group: 'Visualisation', description: 'D3.js · Chart.js · amCharts' },
+  { id: 'delivery', label: 'Delivery', group: 'Delivery', description: 'Azure DevOps · Git · CI/CD · Docker · Kubernetes · Kibana' }
 ];
 
 export const EXPERIENCES: readonly Experience[] = [
@@ -69,17 +62,17 @@ export const EXPERIENCES: readonly Experience[] = [
 ];
 
 export const SERVICES: readonly Service[] = [
-  { id: 'saas', title: 'SaaS MVP Development', icon: '◎', description: 'Turn a validated idea into a focused, launch-ready product.', deliverables: ['Product flow', 'Angular front end', 'API integration'] },
-  { id: 'angular', title: 'Angular Applications', icon: 'A', description: 'Build maintainable Angular interfaces for complex business workflows.', deliverables: ['Architecture', 'Component system', 'State management'] },
-  { id: 'landing', title: 'Landing Pages', icon: '↗', description: 'Create a sharp, fast page built around one clear action.', deliverables: ['Responsive design', 'Motion polish', 'SEO foundations'] },
-  { id: 'websites', title: 'Business Websites', icon: '◇', description: 'Give your business a credible, purposeful home on the web.', deliverables: ['UX structure', 'Responsive build', 'Launch support'] },
-  { id: 'dashboards', title: 'Dashboards & Admin Portals', icon: '▦', description: 'Make operational data easier to understand and act on.', deliverables: ['Data views', 'Role-aware UI', 'Visualisation'] },
-  { id: 'videos', title: 'AI Videos', icon: '▶', description: 'Shape concepts into short AI-assisted promotional motion.', deliverables: ['Concept', 'Generation', 'Editing'] },
-  { id: 'ads', title: 'Animated Advertisements', icon: '✦', description: 'Design concise motion pieces that make an offer memorable.', deliverables: ['Storyboard', 'Motion design', 'Delivery formats'] },
-  { id: 'social', title: 'Social Media Strategy', icon: '#', description: 'Build a practical content system around audience and goals.', deliverables: ['Research', 'Content pillars', 'Calendar'] },
-  { id: 'content', title: 'Content Creation', icon: '✎', description: 'Develop platform-aware ideas, hooks and scripts.', deliverables: ['Hooks', 'Scripts', 'Content plan'] },
-  { id: 'maintenance', title: 'Website Maintenance', icon: '↻', description: 'Keep your site healthy, current and dependable.', deliverables: ['Updates', 'Performance checks', 'Issue resolution'] },
-  { id: 'api', title: 'API Integration', icon: '⇄', description: 'Connect interfaces cleanly to the services they depend on.', deliverables: ['Data contracts', 'Error states', 'Integration testing'] }
+  { id: 'saas', title: 'SaaS MVP Development', description: 'Turn a validated idea into a focused, launch-ready product.', deliverables: ['Product flow', 'Angular front end', 'API integration'] },
+  { id: 'angular', title: 'Angular Applications', description: 'Build maintainable Angular interfaces for complex business workflows.', deliverables: ['Architecture', 'Component system', 'State management'] },
+  { id: 'landing', title: 'Landing Pages', description: 'Create a sharp, fast page built around one clear action.', deliverables: ['Responsive design', 'Motion polish', 'SEO foundations'] },
+  { id: 'websites', title: 'Business Websites', description: 'Give your business a credible, purposeful home on the web.', deliverables: ['UX structure', 'Responsive build', 'Launch support'] },
+  { id: 'dashboards', title: 'Dashboards & Admin Portals', description: 'Make operational data easier to understand and act on.', deliverables: ['Data views', 'Role-aware UI', 'Visualisation'] },
+  { id: 'videos', title: 'AI Videos', description: 'Shape concepts into short AI-assisted promotional motion.', deliverables: ['Concept', 'Generation', 'Editing'] },
+  { id: 'ads', title: 'Animated Advertisements', description: 'Design concise motion pieces that make an offer memorable.', deliverables: ['Storyboard', 'Motion design', 'Delivery formats'] },
+  { id: 'social', title: 'Social Media Strategy', description: 'Build a practical content system around audience and goals.', deliverables: ['Research', 'Content pillars', 'Calendar'] },
+  { id: 'content', title: 'Content Creation', description: 'Develop platform-aware ideas, hooks and scripts.', deliverables: ['Hooks', 'Scripts', 'Content plan'] },
+  { id: 'maintenance', title: 'Website Maintenance', description: 'Keep your site healthy, current and dependable.', deliverables: ['Updates', 'Performance checks', 'Issue resolution'] },
+  { id: 'api', title: 'API Integration', description: 'Connect interfaces cleanly to the services they depend on.', deliverables: ['Data contracts', 'Error states', 'Integration testing'] }
 ];
 
 export const RECOGNITION: readonly Recognition[] = [
@@ -94,5 +87,3 @@ export const CONTACT_PATHS: readonly ContactPath[] = [
   { audience: 'Business', label: 'Build a website or landing page', subject: 'Website project' },
   { audience: 'Creative client', label: 'Create AI media or plan social growth', subject: 'Creative project' }
 ];
-
-export const FUTURE_CONTENT_MEDIA: readonly { src: string; alt: string }[] = [];

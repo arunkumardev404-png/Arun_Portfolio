@@ -18,7 +18,7 @@ describe('App', () => {
     const fixture = TestBed.createComponent(App);
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('I connect ideas into systems');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Angular product engineer');
     expect(compiled.querySelector('#skills')).toBeTruthy();
     expect(compiled.querySelector('#experience')).toBeTruthy();
     expect(compiled.querySelector('#contact')).toBeTruthy();
